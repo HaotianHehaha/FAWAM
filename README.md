@@ -191,10 +191,6 @@ Checkpoints are saved under `output_dir/<timestamp>/step_<step>/`.
 Start the Force-Envisioned Action Model server by specifying the configuration, checkpoint, and domain:
 
 ```bash
-PROJECT_ROOT="$(pwd)" \
-CONFIG_PATH=/path/to/inference_config.yaml \
-WEIGHT_PATH=/path/to/diffusion_pytorch_model.safetensors \
-DOMAIN_NAME=DATASET_NAME \
 bash web_infer_scripts/run_server.sh
 ```
 
@@ -213,3 +209,20 @@ This project is released under the [MIT License](LICENSE). Third-party models, d
 ## Acknowledgements
 
 This work builds upon [Genie Envisioner](https://github.com/AgibotTech/Genie-Envisioner), [LTX-Video](https://github.com/Lightricks/LTX-Video), Hugging Face Diffusers, Accelerate, and the LeRobot data format.
+
+## Citation
+
+If you find this work useful, please cite:
+
+```bibtex
+@misc{he2026fawam,
+  title         = {FAWAM: Force-Aware World Action Models for Closed-Loop Contact-Rich Manipulation},
+  author        = {Haotian He and Zeyu Yan and Qipeng Liu and Ning Guo and Wenzhao Lian},
+  year          = {2026},
+  eprint        = {2606.08555},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2606.08555}
+}
+```
+
